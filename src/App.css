@@ -11,10 +11,9 @@ h1 {
 
 
 .container {
-  display: flex; 
+  display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 50px;
   width: 100%;
 }
 
@@ -41,7 +40,7 @@ h1 {
   width: 650px;
   box-shadow: 4px 4px 10px gray;
   align-content: space-between;
-  background-color:dimgrey;
+  background-color: dimgrey;
 }
 
 .image {
@@ -95,36 +94,44 @@ h1 {
     display: block;
     max-width: 24em;
   }
+
   .image {
     height: 4em;
     width: 4em;
     margin: 5px;
   }
+
   .images {
     max-width: 90%;
     justify-content: center;
     box-shadow: none;
   }
+
   .end-game {
     max-width: 100%;
   }
+
   .message {
     max-width: 75%;
     max-height: 50%;
     text-align: center;
   }
+
   .login {
     width: 400px;
   }
+
   h1 {
     font-size: 25px;
   }
+
   header {
     max-width: 100%;
   }
+
   .container {
     width: 100%;
     margin: 5vh 0;
-    justify-content:center;
+    justify-content: center;
   }
 }
